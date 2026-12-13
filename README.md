@@ -10,6 +10,7 @@
 |---|---|---|
 | [如何快速起号](https://x.com/Lonely__MH/status/2122272486750290313) | 找对标、拆结构、二创手法、跑通 MVP | [`01-快速起号/`](01-快速起号/)：方法论、对标表、拆解模板、二创清单<br>[`skills/viral-benchmark/`](skills/viral-benchmark/)：爆款对标分析 Skill |
 | [如何拆解一条爆款视频](https://x.com/Lonely__MH/status/2123710962570289446) | 拆开头、结构、拍法、评论，写出自己的拍摄方案 | [`tools/benchmark-studio/`](tools/benchmark-studio/)：对标研究室，拖进视频就出拆解报告的网页工具 |
+| 爆款二创：一条内容出三个平台（文章链接待补） | 找到爆款以后，学结构、换内容，一次做出抖音、小红书、X 的版本 | [`skills/viral-remix/`](skills/viral-remix/)：爆款二创 Skill，配合 popost 生成视频和图文 |
 
 ---
 
@@ -151,6 +152,38 @@ mkdir -p ~/.codex/skills && cp -r skills/viral-benchmark ~/.codex/skills/
 
 ---
 
+## viral-remix · 爆款二创
+
+给它一条任意平台的爆款链接（或本地视频、截图），再说一句「我的内容是……」。它先帮你想清楚这条爆款值得学什么，做二创检查，再按抖音、小红书、X 等平台各出一套方案，交给 [popost](https://github.com/PopostAI/popost) 生成视频和图文，最后留一份复刻记录。
+
+和 viral-benchmark 的分工：viral-benchmark 负责拆解、判断值不值得对标；viral-remix 负责把它做出来。
+
+### 安装
+
+```bash
+npx skills add lonely-dance-lab/self-media-guide --skill viral-remix -g
+```
+
+生成和编辑用的是 popost。没装的话，Agent 会先问你一句，同意后自动安装（`npm install -g popost && popost install`），再在浏览器里授权一次账户。popost 本身开源免费，解析链接和生成图片、视频要算力，每一笔开工前都会先报价，你同意了才做。
+
+### 怎么用
+
+```text
+参考内容：<爆款链接>
+帮我二创这条，我的内容是：<你的主题>。出抖音、小红书、X 三个版本。
+```
+
+它会按这个顺序走：
+
+1. **读懂爆款**：观众停在哪一秒？去掉原题材还剩什么值得学？我手里什么能接上？
+2. **二创检查**：原文案、真人肖像、品牌、有版权的角色、原配乐都换掉，只保留结构、钩子、节奏和版式
+3. **各平台方案**：三个平台共用一个核心内容，只改形式
+4. **交给 popost 生成**：人物先定妆、每个镜头先出关键帧，确认后再生成视频；视频方向对了再出图文和 X
+5. **改稿**：只改要改的部分，能在编辑器里改的不重新生成
+6. **记录**：一份 `复刻记录.md`，发布后回来补数据
+
+---
+
 ## 对标研究室 · 爆款拆解网页
 
 不想装 Agent？用网页也行。拖进一条视频，写一句你想做什么，AI 看完画面，给你一份拆解报告：内容总结、受众、为什么能火、对标建议、复刻思路、三条选题、制作提醒。
@@ -180,11 +213,14 @@ self-media-guide/
 │   ├── 拆解笔记模板.md
 │   └── 二创清单.md
 ├── skills/
-│   └── viral-benchmark/          爆款对标分析 Skill
-│       ├── SKILL.md              Agent 读的说明
-│       ├── references/           筛选规则、报告模板
-│       ├── scripts/probe.py      读视频数据、抽帧
-│       └── examples/             示例报告
+│   ├── viral-benchmark/          爆款对标分析 Skill
+│   │   ├── SKILL.md              Agent 读的说明
+│   │   ├── references/           筛选规则、报告模板
+│   │   ├── scripts/probe.py      读视频数据、抽帧
+│   │   └── examples/             示例报告
+│   └── viral-remix/              爆款二创 Skill（配合 popost）
+│       ├── SKILL.md
+│       └── references/           二创检查、平台规格、指令模板、记录模板
 └── tools/
     └── benchmark-studio/         对标研究室网页工具
         ├── server.mjs            提供页面、转发给模型、贴链接下载
