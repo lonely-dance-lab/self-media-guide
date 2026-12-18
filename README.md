@@ -10,7 +10,7 @@
 |---|---|---|
 | [如何快速起号](https://x.com/Lonely__MH/status/2122272486750290313) | 找对标、拆结构、二创手法、跑通 MVP | [`01-快速起号/`](01-快速起号/)：方法论、对标表、拆解模板、二创清单<br>[`skills/viral-benchmark/`](skills/viral-benchmark/)：爆款对标分析 Skill |
 | [如何拆解一条爆款视频](https://x.com/Lonely__MH/status/2123710962570289446) | 拆开头、结构、拍法、评论，写出自己的拍摄方案 | [`tools/benchmark-studio/`](tools/benchmark-studio/)：对标研究室，拖进视频就出拆解报告的网页工具 |
-| 爆款二创：一条内容出三个平台（文章链接待补） | 找到爆款以后，学结构、换内容，一次做出抖音、小红书、X 的版本 | [`skills/viral-remix/`](skills/viral-remix/)：爆款二创 Skill，配合 popost 生成视频和图文 |
+| [从 0 到 1：用 AI 逆向一切爆款视频和图文](https://x.com/Lonely__MH/status/2133494875073257964) | 找到爆款以后，学结构、换内容，一次做出抖音、小红书、X 的版本 | [`skills/viral-remix/`](skills/viral-remix/)：爆款二创 Skill，配合 popost 生成视频和图文 |
 
 ---
 
